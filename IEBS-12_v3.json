@@ -1,0 +1,3856 @@
+{
+  "dataset_name": "Inclusive Evacuation Benchmark Suite — Magdum",
+  "version": "3.0.0",
+  "seed": 1702026,
+  "data_source": "community-grounded localized synthetic; no individual real records",
+  "community": {
+    "barangay": "Magdum",
+    "city": "Tagum City",
+    "province": "Davao del Norte",
+    "country": "Philippines",
+    "psgc": "1102319010",
+    "population_2024": 13331,
+    "population_2020": 13559,
+    "reference_event": "February 2024 northeast monsoon and trough of LPA flooding",
+    "reported_evacuated_families": 95,
+    "reported_evacuated_persons": 327,
+    "historical_receiving_facility": "Col. Rosalio C. Saludares Elementary School",
+    "interpretation": "Historical counts are background only. A hypothetical localized batch of 12 households and 41 people is modeled; not a sample of identified evacuees or a reconstruction. Existing occupants are separate hypothetical people. Later facility information is not evidence of 2024 operation.",
+    "source_ids": [
+      "SRC01",
+      "SRC02",
+      "SRC03",
+      "SRC04"
+    ],
+    "modeled_households": 12,
+    "modeled_persons": 41,
+    "model_scope": "localized incoming evacuation batch"
+  },
+  "units": {
+    "size": "persons",
+    "capacity": "remaining usable person-spaces",
+    "distance_m": "integer meters; geographic proxy",
+    "objective_travel_cost": "person-meters"
+  },
+  "core_case_ids": [
+    "IEBS-01",
+    "IEBS-02",
+    "IEBS-03",
+    "IEBS-04",
+    "IEBS-05",
+    "IEBS-06",
+    "IEBS-07",
+    "IEBS-08",
+    "IEBS-09",
+    "IEBS-10",
+    "IEBS-11",
+    "IEBS-12"
+  ],
+  "optional_case_ids": [],
+  "cases": [
+    {
+      "case_id": "IEBS-01",
+      "case_name": "Normal evacuation",
+      "category": "normal",
+      "description": "Baseline conditions; full coverage structurally feasible.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 22,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 6,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-02",
+      "case_name": "Severe capacity deficit",
+      "category": "stress",
+      "description": "Higher existing occupancy at all facilities.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 16,
+          "capacity": 14,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 10,
+          "capacity": 8,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 9,
+          "capacity": 7,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-03",
+      "case_name": "Single-feature accessibility bottleneck",
+      "category": "stress",
+      "description": "Step-free entrances at S001 and S003 unavailable; S002 has limited remaining capacity.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 6,
+          "capacity": 24,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": false,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 11,
+          "capacity": 7,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": false,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-04",
+      "case_name": "Multi-group feature competition",
+      "category": "stress",
+      "description": "Mobility-only and sanitation-only alternatives exist; combined needs and medical needs compete for S002.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 22,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 10,
+          "capacity": 8,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": false,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-05",
+      "case_name": "Shelter closure",
+      "category": "perturbation",
+      "description": "S001 unavailable before a fresh allocation; no mid-event transfers modeled.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 0,
+          "is_operational": false,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 6,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-06",
+      "case_name": "Flood-inundated transit connection",
+      "category": "perturbation",
+      "description": "Hypothetical zone-to-shelter road restriction; not a modeled flood or verified route.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 22,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 6,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": false,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": false,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": false,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": false,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-07",
+      "case_name": "Oversized household under late-arrival congestion",
+      "category": "edge",
+      "description": "Extreme late-arrival stress: all shelters nearly occupied; six-person household cannot fit anywhere.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 26,
+          "capacity": 4,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 13,
+          "capacity": 5,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 11,
+          "capacity": 5,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-08",
+      "case_name": "Distance ties",
+      "category": "edge",
+      "description": "All geographic distances coarsened to nearest 100 m; tied distances are resolution effects.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 22,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 6,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 500,
+          "S002": 1800,
+          "S003": 500
+        },
+        "H002": {
+          "S001": 1000,
+          "S002": 1300,
+          "S003": 200
+        },
+        "H003": {
+          "S001": 300,
+          "S002": 2500,
+          "S003": 1200
+        },
+        "H004": {
+          "S001": 300,
+          "S002": 2500,
+          "S003": 1200
+        },
+        "H005": {
+          "S001": 2100,
+          "S002": 200,
+          "S003": 1100
+        },
+        "H006": {
+          "S001": 500,
+          "S002": 1800,
+          "S003": 500
+        },
+        "H007": {
+          "S001": 300,
+          "S002": 2500,
+          "S003": 1200
+        },
+        "H008": {
+          "S001": 2100,
+          "S002": 200,
+          "S003": 1100
+        },
+        "H009": {
+          "S001": 2100,
+          "S002": 200,
+          "S003": 1100
+        },
+        "H010": {
+          "S001": 1000,
+          "S002": 1300,
+          "S003": 200
+        },
+        "H011": {
+          "S001": 500,
+          "S002": 1800,
+          "S003": 500
+        },
+        "H012": {
+          "S001": 300,
+          "S002": 2500,
+          "S003": 1200
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 100
+    },
+    {
+      "case_id": "IEBS-09",
+      "case_name": "Registration order sensitivity",
+      "category": "robustness",
+      "description": "Full population permuted without modifying facts or distances; compare canonical and 20 seeded registration orders.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 22,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 6,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-10",
+      "case_name": "Unsatisfiable medical needs",
+      "category": "failure",
+      "description": "S002 standby power unavailable; no shelter satisfies modeled medical-power requirement.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 22,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 6,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": true,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-11",
+      "case_name": "Missing/unverified facility information",
+      "category": "uncertainty",
+      "description": "Accessible toilet information at S001 and medical-power compatibility at S002 unverified.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 8,
+          "capacity": 22,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": null,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 6,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": null,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 4,
+          "capacity": 12,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": false,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    },
+    {
+      "case_id": "IEBS-12",
+      "case_name": "Multiple simultaneous constraints",
+      "category": "stress",
+      "description": "Higher occupancy, degraded access, unknown medical compatibility and blocked connection.",
+      "data_source": "community-grounded localized synthetic model",
+      "optional_extension": false,
+      "households": [
+        {
+          "household_id": "H001",
+          "size": 3,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H002",
+          "size": 2,
+          "origin_zone": "Z03",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H003",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H004",
+          "size": 4,
+          "origin_zone": "Z01",
+          "requirement_profile": "M",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H005",
+          "size": 1,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H006",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H007",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "A",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H008",
+          "size": 6,
+          "origin_zone": "Z04",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H009",
+          "size": 2,
+          "origin_zone": "Z04",
+          "requirement_profile": "MAP",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H010",
+          "size": 3,
+          "origin_zone": "Z03",
+          "requirement_profile": "P",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": true
+        },
+        {
+          "household_id": "H011",
+          "size": 5,
+          "origin_zone": "Z02",
+          "requirement_profile": "MA",
+          "requires_step_free_access": true,
+          "requires_accessible_sanitation": true,
+          "requires_medical_power": false
+        },
+        {
+          "household_id": "H012",
+          "size": 3,
+          "origin_zone": "Z01",
+          "requirement_profile": "none",
+          "requires_step_free_access": false,
+          "requires_accessible_sanitation": false,
+          "requires_medical_power": false
+        }
+      ],
+      "shelters": [
+        {
+          "shelter_id": "S001",
+          "name": "Col. Rosalio C. Saludares Elementary School",
+          "facility_type": "elementary school",
+          "latitude": 7.47311,
+          "longitude": 125.8426,
+          "coordinate_status": "mapped school point",
+          "designation_status": "historical evacuation use documented",
+          "source_ids": "SRC02;SRC06;SRC07;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 105,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 30,
+          "existing_occupancy": 15,
+          "capacity": 15,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": false,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": false,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S002",
+          "name": "Magdum National High School",
+          "facility_type": "secondary school",
+          "latitude": 7.4613325,
+          "longitude": 125.8257089,
+          "coordinate_status": "mapped school point",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC06;SRC08;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 63,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 18,
+          "existing_occupancy": 9,
+          "capacity": 9,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": true,
+          "water_available": true,
+          "standby_power_operational": true,
+          "medical_power_compatible": null,
+          "health_station_operational": true
+        },
+        {
+          "shelter_id": "S003",
+          "name": "Magdum Barangay Gymnasium",
+          "facility_type": "gymnasium",
+          "latitude": 7.46943,
+          "longitude": 125.83445,
+          "coordinate_status": "barangay hall proxy ONLY; actual gym location unknown",
+          "designation_status": "hypothetical receiving facility",
+          "source_ids": "SRC09;SRC10;SRC11;ASM01",
+          "assumed_net_usable_area_m2": 56,
+          "space_standard_m2_per_person": 3.5,
+          "modeled_total_capacity": 16,
+          "existing_occupancy": 9,
+          "capacity": 7,
+          "is_operational": true,
+          "attribute_provenance": "Hypothetical operating conditions for a designated small receiving section; not a facility audit",
+          "step_free_path": true,
+          "accessible_entrance": true,
+          "has_accessible_toilet": null,
+          "water_available": true,
+          "standby_power_operational": false,
+          "medical_power_compatible": false,
+          "health_station_operational": false
+        }
+      ],
+      "distance_m": {
+        "H001": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H002": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H003": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H004": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H005": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H006": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H007": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        },
+        "H008": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H009": {
+          "S001": 2086,
+          "S002": 193,
+          "S003": 1126
+        },
+        "H010": {
+          "S001": 967,
+          "S002": 1310,
+          "S003": 197
+        },
+        "H011": {
+          "S001": 486,
+          "S002": 1800,
+          "S003": 501
+        },
+        "H012": {
+          "S001": 261,
+          "S002": 2525,
+          "S003": 1222
+        }
+      },
+      "route_open": {
+        "H001": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H002": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H003": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H004": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H005": {
+          "S001": true,
+          "S002": false,
+          "S003": true
+        },
+        "H006": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H007": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H008": {
+          "S001": true,
+          "S002": false,
+          "S003": true
+        },
+        "H009": {
+          "S001": true,
+          "S002": false,
+          "S003": true
+        },
+        "H010": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H011": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        },
+        "H012": {
+          "S001": true,
+          "S002": true,
+          "S003": true
+        }
+      },
+      "distance_resolution_m": 1
+    }
+  ]
+}

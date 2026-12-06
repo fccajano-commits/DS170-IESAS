@@ -1,0 +1,13 @@
+case_id,households,demand,remaining_capacity,capacity_only_upper_bound,population_upper_bound,eligible_pairs,ineligible_pairs,unverified_pairs,blocked_pairs,households_without_eligible_shelter,households_without_individually_fitting_shelter,households_with_equal_feasible_distances
+IEBS-01,12,41,46,41,41,30,6,0,0,0,0,0
+IEBS-02,12,41,29,29,29,30,6,0,0,0,0,0
+IEBS-03,12,41,43,41,34,27,9,0,0,0,0,0
+IEBS-04,12,41,42,41,39,28,8,0,0,0,0,0
+IEBS-05,12,41,24,24,24,20,16,0,0,0,0,0
+IEBS-06,12,41,46,41,41,26,10,0,4,0,0,0
+IEBS-07,12,41,14,14,14,30,6,0,0,0,1,0
+IEBS-08,12,41,46,41,41,30,6,0,0,0,0,2
+IEBS-09,12,41,46,41,41,30,6,0,0,0,0,0
+IEBS-10,12,41,46,41,36,28,8,0,0,2,2,0
+IEBS-11,12,41,46,41,36,26,6,4,0,2,2,0
+IEBS-12,12,41,31,31,31,24,9,3,3,2,2,0

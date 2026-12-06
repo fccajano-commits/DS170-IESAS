@@ -1,0 +1,23 @@
+{
+  "barangay": "Magdum",
+  "city": "Tagum City",
+  "province": "Davao del Norte",
+  "country": "Philippines",
+  "psgc": "1102319010",
+  "population_2024": 13331,
+  "population_2020": 13559,
+  "reference_event": "February 2024 northeast monsoon and trough of LPA flooding",
+  "reported_evacuated_families": 95,
+  "reported_evacuated_persons": 327,
+  "historical_receiving_facility": "Col. Rosalio C. Saludares Elementary School",
+  "interpretation": "Historical counts are background only. A hypothetical localized batch of 12 households and 41 people is modeled; not a sample of identified evacuees or a reconstruction. Existing occupants are separate hypothetical people. Later facility information is not evidence of 2024 operation.",
+  "source_ids": [
+    "SRC01",
+    "SRC02",
+    "SRC03",
+    "SRC04"
+  ],
+  "modeled_households": 12,
+  "modeled_persons": 41,
+  "model_scope": "localized incoming evacuation batch"
+}

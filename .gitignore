@@ -1,0 +1,14 @@
+# Notebook/runtime artifacts (the root frozen JSON inputs remain tracked)
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+/data/
+/results/
+/regenerated_data/
+/IESAS_v3_Final_Evaluation_Results.zip
+.DS_Store
+Thumbs.db

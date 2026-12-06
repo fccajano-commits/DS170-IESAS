@@ -1,0 +1,182 @@
+{
+  "version": "3.0.0",
+  "seed": 1702026,
+  "configs": [
+    {
+      "case_id": "IEBS-01",
+      "case_name": "Normal evacuation",
+      "category": "normal",
+      "description": "Baseline conditions; full coverage structurally feasible."
+    },
+    {
+      "case_id": "IEBS-02",
+      "case_name": "Severe capacity deficit",
+      "category": "stress",
+      "description": "Higher existing occupancy at all facilities.",
+      "remaining": {
+        "S001": 14,
+        "S002": 8,
+        "S003": 7
+      }
+    },
+    {
+      "case_id": "IEBS-03",
+      "case_name": "Single-feature accessibility bottleneck",
+      "category": "stress",
+      "description": "Step-free entrances at S001 and S003 unavailable; S002 has limited remaining capacity.",
+      "remaining": {
+        "S001": 24,
+        "S002": 7
+      },
+      "features": {
+        "S001": {
+          "accessible_entrance": false
+        },
+        "S003": {
+          "accessible_entrance": false
+        }
+      }
+    },
+    {
+      "case_id": "IEBS-04",
+      "case_name": "Multi-group feature competition",
+      "category": "stress",
+      "description": "Mobility-only and sanitation-only alternatives exist; combined needs and medical needs compete for S002.",
+      "remaining": {
+        "S002": 8
+      },
+      "features": {
+        "S001": {
+          "has_accessible_toilet": false
+        },
+        "S003": {
+          "accessible_entrance": false,
+          "has_accessible_toilet": true
+        }
+      }
+    },
+    {
+      "case_id": "IEBS-05",
+      "case_name": "Shelter closure",
+      "category": "perturbation",
+      "description": "S001 unavailable before a fresh allocation; no mid-event transfers modeled.",
+      "features": {
+        "S001": {
+          "is_operational": false
+        }
+      }
+    },
+    {
+      "case_id": "IEBS-06",
+      "case_name": "Flood-inundated transit connection",
+      "category": "perturbation",
+      "description": "Hypothetical zone-to-shelter road restriction; not a modeled flood or verified route.",
+      "blocked": [
+        [
+          "Z01",
+          "S001"
+        ]
+      ]
+    },
+    {
+      "case_id": "IEBS-07",
+      "case_name": "Oversized household under late-arrival congestion",
+      "category": "edge",
+      "description": "Extreme late-arrival stress: all shelters nearly occupied; six-person household cannot fit anywhere.",
+      "remaining": {
+        "S001": 4,
+        "S002": 5,
+        "S003": 5
+      }
+    },
+    {
+      "case_id": "IEBS-08",
+      "case_name": "Distance ties",
+      "category": "edge",
+      "description": "All geographic distances coarsened to nearest 100 m; tied distances are resolution effects.",
+      "distance_resolution_m": 100
+    },
+    {
+      "case_id": "IEBS-09",
+      "case_name": "Registration order sensitivity",
+      "category": "robustness",
+      "description": "Full population permuted without modifying facts or distances; compare canonical and 20 seeded registration orders.",
+      "order_seed": 17009,
+      "replicate_seeds": [
+        17009,
+        17010,
+        17011,
+        17012,
+        17013,
+        17014,
+        17015,
+        17016,
+        17017,
+        17018,
+        17019,
+        17020,
+        17021,
+        17022,
+        17023,
+        17024,
+        17025,
+        17026,
+        17027,
+        17028
+      ]
+    },
+    {
+      "case_id": "IEBS-10",
+      "case_name": "Unsatisfiable medical needs",
+      "category": "failure",
+      "description": "S002 standby power unavailable; no shelter satisfies modeled medical-power requirement.",
+      "features": {
+        "S002": {
+          "standby_power_operational": false
+        }
+      }
+    },
+    {
+      "case_id": "IEBS-11",
+      "case_name": "Missing/unverified facility information",
+      "category": "uncertainty",
+      "description": "Accessible toilet information at S001 and medical-power compatibility at S002 unverified.",
+      "features": {
+        "S001": {
+          "has_accessible_toilet": null
+        },
+        "S002": {
+          "medical_power_compatible": null
+        }
+      }
+    },
+    {
+      "case_id": "IEBS-12",
+      "case_name": "Multiple simultaneous constraints",
+      "category": "stress",
+      "description": "Higher occupancy, degraded access, unknown medical compatibility and blocked connection.",
+      "remaining": {
+        "S001": 15,
+        "S002": 9,
+        "S003": 7
+      },
+      "features": {
+        "S001": {
+          "accessible_entrance": false
+        },
+        "S002": {
+          "medical_power_compatible": null
+        },
+        "S003": {
+          "has_accessible_toilet": null
+        }
+      },
+      "blocked": [
+        [
+          "Z04",
+          "S002"
+        ]
+      ]
+    }
+  ]
+}

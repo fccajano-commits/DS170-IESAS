@@ -1,0 +1,5 @@
+zone_id,label,latitude,longitude,household_count,provenance,source_ids
+Z01,Northeastern cluster (Purok 2A-inspired),7.475,125.844,4,Synthetic point near Saludares ES; not verified Purok 2A centroid,SRC05;SRC07;ASM01
+Z02,North-central corridor cluster,7.47127,125.8386,3,Synthetic point between school and hall proxy; approximate geographic context,SRC07;SRC10;ASM01
+Z03,Central corridor cluster,7.468,125.8355,2,Synthetic point near hall reference,SRC10;ASM01
+Z04,Southwestern cluster,7.4625,125.827,3,Synthetic point near Magdum NHS,SRC08;ASM01

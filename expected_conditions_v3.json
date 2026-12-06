@@ -1,0 +1,954 @@
+{
+  "version": "3.0.0",
+  "purpose": "Structural and truth-table test fixtures only; never supply to solvers; no optimality labels or assignments.",
+  "cases": {
+    "IEBS-01": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-01",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 46,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 41,
+        "eligible_pairs": 30,
+        "ineligible_pairs": 6,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-02": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-02",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 29,
+        "capacity_only_upper_bound": 29,
+        "population_upper_bound": 29,
+        "eligible_pairs": 30,
+        "ineligible_pairs": 6,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-03": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-03",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 43,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 34,
+        "eligible_pairs": 27,
+        "ineligible_pairs": 9,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-04": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-04",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 42,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 39,
+        "eligible_pairs": 28,
+        "ineligible_pairs": 8,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-05": {
+      "expected_status": {
+        "H001": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-05",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 24,
+        "capacity_only_upper_bound": 24,
+        "population_upper_bound": 24,
+        "eligible_pairs": 20,
+        "ineligible_pairs": 16,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-06": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-06",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 46,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 41,
+        "eligible_pairs": 26,
+        "ineligible_pairs": 10,
+        "unverified_pairs": 0,
+        "blocked_pairs": 4,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-07": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-07",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 14,
+        "capacity_only_upper_bound": 14,
+        "population_upper_bound": 14,
+        "eligible_pairs": 30,
+        "ineligible_pairs": 6,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 1,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-08": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-08",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 46,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 41,
+        "eligible_pairs": 30,
+        "ineligible_pairs": 6,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 2
+      }
+    },
+    "IEBS-09": {
+      "expected_status": {
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H011": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-09",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 46,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 41,
+        "eligible_pairs": 30,
+        "ineligible_pairs": 6,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 0,
+        "households_without_individually_fitting_shelter": 0,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-10": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "ineligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "ineligible",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-10",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 46,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 36,
+        "eligible_pairs": 28,
+        "ineligible_pairs": 8,
+        "unverified_pairs": 0,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 2,
+        "households_without_individually_fitting_shelter": 2,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-11": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "unverified",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "unverified",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "unverified",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "unverified",
+          "S002": "eligible",
+          "S003": "ineligible"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-11",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 46,
+        "capacity_only_upper_bound": 41,
+        "population_upper_bound": 36,
+        "eligible_pairs": 26,
+        "ineligible_pairs": 6,
+        "unverified_pairs": 4,
+        "blocked_pairs": 0,
+        "households_without_eligible_shelter": 2,
+        "households_without_individually_fitting_shelter": 2,
+        "households_with_equal_feasible_distances": 0
+      }
+    },
+    "IEBS-12": {
+      "expected_status": {
+        "H001": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H002": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H003": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H004": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H005": {
+          "S001": "eligible",
+          "S002": "ineligible",
+          "S003": "eligible"
+        },
+        "H006": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        },
+        "H007": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "unverified"
+        },
+        "H008": {
+          "S001": "eligible",
+          "S002": "ineligible",
+          "S003": "eligible"
+        },
+        "H009": {
+          "S001": "ineligible",
+          "S002": "ineligible",
+          "S003": "ineligible"
+        },
+        "H010": {
+          "S001": "ineligible",
+          "S002": "unverified",
+          "S003": "ineligible"
+        },
+        "H011": {
+          "S001": "ineligible",
+          "S002": "eligible",
+          "S003": "unverified"
+        },
+        "H012": {
+          "S001": "eligible",
+          "S002": "eligible",
+          "S003": "eligible"
+        }
+      },
+      "structural_metrics": {
+        "case_id": "IEBS-12",
+        "households": 12,
+        "demand": 41,
+        "remaining_capacity": 31,
+        "capacity_only_upper_bound": 31,
+        "population_upper_bound": 31,
+        "eligible_pairs": 24,
+        "ineligible_pairs": 9,
+        "unverified_pairs": 3,
+        "blocked_pairs": 3,
+        "households_without_eligible_shelter": 2,
+        "households_without_individually_fitting_shelter": 2,
+        "households_with_equal_feasible_distances": 0
+      }
+    }
+  }
+}

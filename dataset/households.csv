@@ -1,0 +1,13 @@
+household_id,size,origin_zone,requirement_profile,requires_step_free_access,requires_accessible_sanitation,requires_medical_power
+H001,3,Z02,none,False,False,False
+H002,2,Z03,none,False,False,False
+H003,4,Z01,none,False,False,False
+H004,4,Z01,M,True,False,False
+H005,1,Z04,none,False,False,False
+H006,5,Z02,none,False,False,False
+H007,3,Z01,A,False,True,False
+H008,6,Z04,none,False,False,False
+H009,2,Z04,MAP,True,True,True
+H010,3,Z03,P,False,False,True
+H011,5,Z02,MA,True,True,False
+H012,3,Z01,none,False,False,False

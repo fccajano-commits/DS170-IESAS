@@ -1,0 +1,17 @@
+{
+  "version": "3.0.0",
+  "checks": {
+    "generator_structural_assertions": "passed",
+    "all_twelve_scenario_conditions": "passed",
+    "stage6_schema_and_frozen_benchmark_validator_with_updated_dimensions": "passed",
+    "stage6_forward_chaining_and_direct_oracle_agreement": 432,
+    "stage6_population_bound_agreement": 12,
+    "deterministic_regeneration_files": 11,
+    "allocation_solvers_executed": false
+  },
+  "sha256": {
+    "IEBS-12_v3.json": "f8f453e8f61c7d13d480c379cb19c54b8339bdd859793bb3a86fa1be78d33edf",
+    "expected_conditions_v3.json": "84a84cf531c39549d7024ee8599c7fb6905dd5bd2117c1e378b4479aad282917",
+    "registration_orders.json": "844906a12df3736d613bb26b60bb61ded36cbf6f0a12bb204e119794b243f3d0"
+  }
+}

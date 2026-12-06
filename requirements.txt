@@ -1,0 +1,6 @@
+# Third-party plotting dependency and local Jupyter frontend.
+# Colab normally provides both; the solvers use the Python standard library.
+# Compatible ranges, not an exact Colab environment lockfile.
+matplotlib>=3.9,<4
+notebook>=7,<8
+ipykernel>=6,<8
